@@ -1,0 +1,10 @@
+{
+  "name": "GF Timer",
+  "short_name": "GF Timer",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#101018",
+  "theme_color": "#ff4b7d",
+  "description": "Countdown until I see her again, and time since I last saw her.",
+  "icons": []
+}

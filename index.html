@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GF Timer</title>
+  <meta name="theme-color" content="#ff4b7d" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>GF Timer</h1>
+
+    <div class="settings-row">
+      <label for="displayMode">Display as:</label>
+      <select id="displayMode">
+        <option value="dhms">Days + hours + minutes + seconds</option>
+        <option value="days">Total days</option>
+        <option value="hours">Total hours</option>
+        <option value="minutes">Total minutes</option>
+      </select>
+    </div>
+
+    <section class="timer-card">
+      <h2>Until I see her again</h2>
+      <div id="untilDisplay" class="time-display">—</div>
+
+      <div class="control-row">
+        <label>Next time I see her:</label>
+        <input type="datetime-local" id="nextSeenInput" />
+        <button id="nextSeenNow">Set to now</button>
+      </div>
+    </section>
+
+    <section class="timer-card">
+      <h2>Since I last saw her</h2>
+      <div id="sinceDisplay" class="time-display">—</div>
+
+      <div class="control-row">
+        <label>Last time I saw her:</label>
+        <input type="datetime-local" id="lastSeenInput" />
+        <button id="lastSeenNow">Set to now</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker
+          .register("/service-worker.js")
+          .catch((err) => console.error("SW registration failed", err));
+      });
+    }
+  </script>
+</body>
+</html>

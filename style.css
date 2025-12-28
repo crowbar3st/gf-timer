@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    sans-serif;
+  background: radial-gradient(circle at top, #2b2b3a, #101018);
+  color: #f7f7ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.app {
+  margin: 24px;
+  padding: 24px;
+  max-width: 600px;
+  width: 100%;
+  background: rgba(18, 18, 30, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.settings-row select {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #181824;
+  color: #f7f7ff;
+}
+
+.timer-card {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(41, 41, 63, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.timer-card h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.time-display {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.3rem;
+  margin: 4px 0 12px;
+}
+
+.control-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.control-row label {
+  flex: 0 0 auto;
+  min-width: 150px;
+}
+
+input[type="datetime-local"] {
+  flex: 1 1 180px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #181824;
+  color: #f7f7ff;
+}
+
+button {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: none;
+  background: #ff4b7d;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: transform 0.08s ease, box-shadow 0.08s ease,
+    background 0.1s ease;
+}
+
+button:hover {
+  background: #ff275f;
+  box-shadow: 0 4px 10px rgba(255, 75, 125, 0.4);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
